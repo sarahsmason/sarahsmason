@@ -1,8 +1,8 @@
 ## 👋 Hi, I'm Sarah Mason
 
-**Analytics & Data Product • Business Insights • Data Strategy**
+**Analytics • Business Insights • Data Strategy**
 
-Analytics and data professional with **7+ years of experience**, including **4+ years as a Senior [your title]**. I turn multi-source healthcare data into decision-ready insight and reusable data products, using normalized SQL/dbt models, governed pipelines, and Tableau visualizations for population analytics, market performance, and cost-of-care modeling.
+Analytics and data professional with **7+ years of experience**, including **4+ years as a Senior Research Analyst**. I turn multi-source healthcare data into decision-ready insight and reusable data products, using normalized SQL/dbt models, governed pipelines, and Tableau visualizations for population analytics, market performance, and cost-of-care modeling.
 
 I'm known for reliable data design, scalable and automated reporting, and storytelling that helps leaders act on the numbers. I also apply AI-assisted analytics development to improve consistency, speed, and clarity across the analytics lifecycle.
 
