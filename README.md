@@ -20,15 +20,15 @@ I'm known for reliable data design, scalable and automated reporting, and storyt
 
 > Employer and client work is confidential. These are **open-source & built by me**.
 
-- 💡 **[On_Time](https://github.com/sarahsmason/On_Time)**
+- **[On_Time](https://github.com/sarahsmason/On_Time)**
   An Alexa+ add-on built as an MCP server (spec 2025-11-25) that keeps your lights in step with the sun, the seasons, and you, easing through Daylight Saving Time.
   🛠 Python, MCP, Alexa+
 
-- 📈 **[Time_Series_Explorer](https://github.com/sarahsmason/Time_Series_Explorer)**
+- **[Time_Series_Explorer](https://github.com/sarahsmason/Time_Series_Explorer)**
   Streamlit dashboard that loads a CSV, detects date and value columns, and shows KPIs, filters, and an interactive time-series chart.
   🛠 Python, Streamlit
 
-- 🔍 **[Data_Snapshot](https://github.com/sarahsmason/Data_Snapshot)**
+- **[Data_Snapshot](https://github.com/sarahsmason/Data_Snapshot)**
   A Python utility that summarizes the contents of a CSV file.
   🛠 Python
 
@@ -41,12 +41,12 @@ I'm known for reliable data design, scalable and automated reporting, and storyt
 
 I'm the founder and consultant at Sarah Mason Consulting, LLC, where I help organizations improve decision-making, increase productivity, and solve complex operational challenges through trusted data and practical applications of AI, with a focus on measurable business outcomes.
 
-- 📊 Data & Analytics Strategy
-- 🤖 AI Innovation & Enablement
-- 🧭 Strategic Assessments
-- 💬 Advisory Services
-- 🔄 Transformation Initiatives
-- 🎯 Fractional Leadership
+- Data & Analytics Strategy
+- AI Innovation & Enablement
+- Strategic Assessments
+- Advisory Services
+- Transformation Initiatives
+- Fractional Leadership
 
 Based in New York, serving organizations seeking operational innovation through data and AI.
 
