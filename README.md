@@ -2,7 +2,7 @@
 
 **Analytics • Business Insights • Data Strategy**
 
-Analytics and data professional with **7+ years of experience**, including **4+ years as a Senior Research Analyst**. I turn multi-source healthcare data into decision-ready insight and reusable data products, using normalized SQL/dbt models, governed pipelines, and Tableau visualizations for population analytics, market performance, and cost-of-care modeling.
+Analytics and data professional with **7+ years of experience**, including **4+ years as a Senior Research Analyst**. I turn multi-source healthcare data into decision-ready insight and reusable data products, using SQL/dbt models, governed pipelines, and Tableau dashboards for population analytics, market performance, and cost-of-care modeling.
 
 I'm known for reliable data design, scalable and automated reporting, and storytelling that helps leaders act on the numbers. I also apply AI-assisted analytics development to improve consistency, speed, and clarity across the analytics lifecycle.
 
@@ -12,7 +12,7 @@ I'm known for reliable data design, scalable and automated reporting, and storyt
 > 
 > **Hiring?** Open to **Senior / Lead / Manager roles in Analytics and Data** · Remote or hybrid (NYC)
 >
-> **Need a partner?** I'm also the founder of **Sarah Mason Consulting, LLC** · [see below ↓](#-sarah-mason-consulting-llc)
+> **Need a partner?** I'm also the founder, consultant at **Sarah Mason Consulting, LLC** · [see below ↓](#-sarah-mason-consulting-llc)
 
 ---
 
@@ -25,7 +25,7 @@ I'm known for reliable data design, scalable and automated reporting, and storyt
   🛠 Python, MCP, Alexa+
 
 - 📈 **[Time_Series_Explorer](https://github.com/sarahsmason/Time_Series_Explorer)**
-  A Streamlit app that opens a CSV, finds the date and value columns, and shows KPI highlights, filters, and a large interactive line chart.
+  Streamlit dashboard that loads a CSV, detects date and value columns, and shows KPIs, filters, and an interactive time-series chart.
   🛠 Python, Streamlit
 
 - 🔍 **[Data_Snapshot](https://github.com/sarahsmason/Data_Snapshot)**
@@ -58,4 +58,4 @@ Open to new roles, consulting engagements, and networking with others in data, a
 
 - 🌐 [sarahsmason.com](https://www.sarahsmason.com)
 - 💼 [linkedin.com/in/sarahsmason](https://www.linkedin.com/in/sarahsmason)
-- ✉️ [smason2@oswego.edu]
+- ✉️ smason2@oswego.edu
