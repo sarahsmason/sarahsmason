@@ -18,7 +18,8 @@ I'm known for reliable data design, scalable and automated reporting, and storyt
 
 ### 📌 Selected Work
 
-> Employer and client work is confidential. These are **open-source & built by me**.
+> Employer and client work is confidential.
+> These are **open-source & built by me**:
 
 - **[On_Time](https://github.com/sarahsmason/On_Time)**
   An Alexa+ add-on built as an MCP server (spec 2025-11-25) that keeps your lights in step with the sun, the seasons, and you, easing through Daylight Saving Time.
@@ -32,7 +33,7 @@ I'm known for reliable data design, scalable and automated reporting, and storyt
   A Python utility that summarizes the contents of a CSV file.
   🛠 Python
 
-> This is a **work sample & built by me**.
+> This is a **work sample & built by me**:
 > 
 - **[Data_Quality](https://sarahsmason.github.io/Data_Quality/)**
   Power BI work sample that finds patient records needing review, shows which department to check first, and lists what to fix. Uses sample data. 🛠 Power BI (Power Query, DAX), HTML
