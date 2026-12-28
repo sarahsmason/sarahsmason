@@ -32,6 +32,9 @@ I'm known for reliable data design, scalable and automated reporting, and storyt
   A Python utility that summarizes the contents of a CSV file.
   🛠 Python
 
+- **[Data_Quality](https://sarahsmason.github.io/Data_Quality/)**
+  Power BI work sample that finds patient records needing review, shows which department to check first, and lists what to fix. Uses sample data. 🛠 Power BI (Power Query, DAX), HTML
+
 ---
 
 ### 🏢 Sarah Mason Consulting, LLC
